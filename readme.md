@@ -1,32 +1,32 @@
-# 🔍 Master Deep Search - OSINT Tool
+🖼️ Web Image & CSS Asset Scraper
+ඕනෑම වෙබ් අඩවියක ඇති පින්තූර (Images) සහ CSS ගොනු තුළ ඇති පසුබිම් රූප (Background Images) ඉතා වේගයෙන් ඩවුන්ලෝඩ් කරගැනීම සඳහා නිර්මාණය කළ පයිතන් මෙවලමකි.
 
-මෙය පයිතන් (Python) මගින් නිර්මාණය කරන ලද බලගතු සෙවුම් මෙවලමකි (Search Tool). මෙහි විශේෂත්වය වන්නේ Google, DuckDuckGo, Reddit සහ Torrent අඩවි කිහිපයක් හරහා එකවර සෙවුම් සිදු කර සවිස්තරාත්මක වාර්තාවක් ලබා දීමයි.
+✨ Features
+HTML Image Extraction: වෙබ් පිටුවේ ඇති සියලුම <img> ටැග් හඳුනාගෙන පින්තූර ලබා ගනී.
 
-## 🚀 Key Features
+Deep CSS Parsing: වෙබ් අඩවියට සම්බන්ධ කර ඇති සියලුම CSS ෆයිල් පරීක්ෂා කර, ඒවායේ ඇති background-image: url() ලින්ක් සොයා ගනී.
 
-* **Multi-Engine Search:** Google සහ DuckDuckGo යන සෙවුම් යන්ත්‍ර දෙකම එකවර භාවිතා කරයි.
-* **Automatic Proxy Scraper:** Google හෝ DuckDuckGo මගින් IP එක Block වීම වැළැක්වීමට ස්වයංක්‍රීයව අලුත් Proxy එකක් සොයාගෙන භාවිතා කරයි.
-* **Specialized Scanning:** සාමාන්‍ය වෙබ් අඩවි වලට අමතරව Reddit සහ Torrent සයිට් වල පමණක් සෙවීමේ හැකියාව.
-* **Smart Reporting:** සෙවුම් ප්‍රතිඵල සියල්ල පිළිවෙළකට සකසා `.txt` ගොනුවක් ලෙස ස්වයංක්‍රීයව Save කරයි.
-* **User-Agent Rotation:** ආරක්ෂාව සඳහා නිරන්තරයෙන් User-Agent වෙනස් කරයි.
+Absolute URL Conversion: සාපේක්ෂ ලින්ක් (Relative paths) ස්වයංක්‍රීයව සම්පූර්ණ යුනිවර්සල් ලින්ක් (Absolute URLs) බවට පත් කරයි.
 
-## 🛠 Tech Stack
+Auto-Organization: ඩවුන්ලෝඩ් කරන සියලුම පින්තූර images/ නමැති ෆෝල්ඩරයක් තුළ පිළිවෙළකට සුරකියි.
 
-* **Language:** Python
-* **Libraries:** `requests`, `duckduckgo_search`, `googlesearch-python`, `colorama`, `fake-useragent`
+🛠 Tech Stack
+Language: Python
 
-## 📦 Installation & Usage
+Libraries: requests, BeautifulSoup4, cssutils
 
-1. **Libraries Install කරගන්න:**
-   ```bash
-   pip install requests duckduckgo_search googlesearch-python colorama fake-useragent
-Script එක Run කරන්න:
+📦 Setup & Usage
+අවශ්‍ය Libraries ස්ථාපනය කරන්න:
 
 Bash
-python search_tool.py
-Keyword එක ඇතුළත් කරන්න: සෙවීමට අවශ්‍ය පදය (Keyword) ලබා දුන් පසු ස්ක්‍රිප්ට් එක මගින් සෙවීම අරඹා වාර්තාවක් සාදනු ඇත.
+pip install requests beautifulsoup4 cssutils
+ස්ක්‍රිප්ට් එක ක්‍රියාත්මක කරන්න:
 
-⚠️ Disclaimer
-මෙම මෙවලම අධ්‍යාපනික කටයුතු (Educational purposes) සඳහා පමණක් භාවිතා කරන්න.
+Bash
+python scraper.py
+URL එක ලබා දෙන්න: ඔබට අවශ්‍ය වෙබ් අඩවියේ සම්පූර්ණ ලින්ක් එක (e.g., https://example.com) ඇතුළත් කරන්න.
 
-Developed by Dasun Ravihansa | 🆔 ORCID: 0009-0005-9257-5147
+📁 Output
+ස්ක්‍රිප්ට් එක අවසානයේ සියලුම පින්තූර ව්‍යාපෘතිය ඇති ෆෝල්ඩරයේම images/ යන නාමයෙන් යුත් ෆෝල්ඩරයක සේව් වේ.
+
+Developed by Dasun Ravihansa | 🆔 ORCID: 0009-0005-9257-514
